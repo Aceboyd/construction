@@ -1,4 +1,5 @@
 import React, { useRef } from 'react';
+import Header from './components/Header';
 import Hero from './components/Hero';
 import Services from './components/Services';
 import Gallery from './components/Gallery';
@@ -12,7 +13,8 @@ function App() {
   const contactRef = useRef(null);
 
   return (
-    <div className="bg-white">
+    <div className="bg-slate-950 text-slate-100 min-h-screen">
+      <Header />
       <main>
         <Hero />
         <Services />
